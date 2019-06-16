@@ -1,4 +1,6 @@
-
+# Détermination de guerre au hasard
+Ennemi ? 
+Objectif ?
 
 
 
