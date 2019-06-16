@@ -1,4 +1,5 @@
 Plans qui peuvent être lancés par le joueur si il est gradé ou mission a suivre pour un subordonné.
 
-Provoquer une épidémie
+[provoquer une épidémie](epidemie)
 
+[expérience sur la malepierre](experience-malepierre)
