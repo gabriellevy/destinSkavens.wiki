@@ -1,3 +1,8 @@
+## Détermination du lieu de naissance
+
+## Détermination du [clan](clan)
+Un clan au hasard parmi ceux listés
+
 ## Détermination de la [fourrure](fourrure)
 
 ## Enfance
