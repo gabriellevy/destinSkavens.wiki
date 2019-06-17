@@ -3,6 +3,7 @@
 * [vie courante](vie-courante)
 * [plans skavens](plans-skavens)
 * [guerres](guerres)
+* [Guerres de clan](guerres-de-clans)
 - Caracs
 * [Fourrure](fourrure)
 * [profession](profession)
