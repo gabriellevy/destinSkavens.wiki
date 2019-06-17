@@ -1,13 +1,21 @@
+Taille de base = 0.9m + 1D10 * 10cm => calculer au hasard et ajouter un commentaire sur la taille relative aux autres skavens
 
-
-Blanche
+## Gris et cornu
 1 sur 10000
+Prophète
 
-Noire
+## Blanche
+1 sur 1000
+Chef ou magicien
+
+## Noire
 1sur 100
+La marque des tueurs
+taille + 30cm
 
-Brune
+## Brune
 1 sur 2
 
-Brune tachetée de noir
+## Brune tachetée de noir
 1 sur 2
+
