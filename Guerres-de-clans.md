@@ -14,8 +14,14 @@ forceDuClanEnnemi/[cf forces de [clan](clan)]
 
 # Attaques violentes
 
+
 ## Tentative d'empoisonnement de puit
 `Les réserves d’eau du domaine d’un de ses adversaires furent contaminées par un germe infectieux acheté à prix d’or au Clan Pestilens, puis une attaque surprise vit le Seigneur Creuse-les-Terriers marcher à la tête des guerriers de son clan et piétiner des corps empoisonnés par centaines pour massacrer les rares survivants et clamer son bon droit sur le labyrinthe de galeries.`
 
 
 # Guerres ouvertes
+
+
+
+# Fin de guerre
+Si le clan du héros a perdu alors celui ci, si il a survécu, devient automatiquement esclave du camps vainqueur et perd toutes ses possessions et tout son statut social.
