@@ -7,3 +7,4 @@
 * [Fourrure](fourrure)
 * [profession](profession)
 * [Grades](grades)
+* [Clans](Clans)
