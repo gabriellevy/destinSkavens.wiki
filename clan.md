@@ -1,4 +1,4 @@
-Les clans ont un indice de puissance sur 1000. 1000 étant le clan Skyre et 0 signifiant que le clan est écrasé et ses membres réduits en esclavage.
+Les clans ont un indice de puissance sur 1000. 1000 étant le clan Skyre et 0 signifiant que le clan est écrasé et ses membres réduits en esclavage. Lors d'une guerre des clans en particulier, cette valeur peut changer et mener à al fortune ou à la ruine du joueur, parfois sans qu'il y puisse quoi que ce soit.
 
 ## Rictus
 Seigneur : Kratch, griffe de la damnation
