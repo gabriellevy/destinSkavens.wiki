@@ -7,7 +7,8 @@ Si skaven de classe guerrier des clans ou inférieur 1sur 10 de mourir de faim
 - 1 sur 15 : suffisamment grave pour qu'une guerre de régulation de population soit déclenchée ([guerre](guerres) au hasard)
 
 ## Rencontre avec un minotaure
-1 sur 100
+(ou autre monstre aléatoire ?)
+1 sur 300
 En compagnie de son frère
  - fuir ? combattre ? sacrifier son frère ?
    _ On rapporte l’histoire de deux Skavens issus du même géniteur. Alors qu’ils exploraient les bois, ils rencontrèrent un Minotaure affamé. Ils eurent la sagesse de s’enfuir, mais le monstre les poursuivit des kilomètres durant._
@@ -21,3 +22,13 @@ En compagnie de son frère
 ## mort de vieillesse
 Si âge >= 20 ans
 Proba : âge \ 100
+
+## Attaqué par un clan ennemi
+Proba 1 sur 100
+Votre clan a été apperçu comme une bonne proie par le clan [?] qui commence à comploter contre le votre. [Guerre des clans !](guerres-de-clans)
+
+
+## Attaque d'un autre clan
+Si chef de clan le joueur a le choix de vraiment attaquer ou pas
+Proba 1 sur 50
+Votre clan a identifié un clan qui semble une proie facile et prépare une guerre contre lui. [Guerre des clans !](guerres-de-clans)
