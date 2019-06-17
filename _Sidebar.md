@@ -1,5 +1,5 @@
 * [Chronologie](chronologie)
-* [Spécificités](Spécificités)
+* [Règles spéciales](Spécificités)
  - événements
 * [vie courante](vie-courante)
 * [plans skavens](plans-skavens)
