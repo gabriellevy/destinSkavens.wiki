@@ -1,0 +1,3 @@
+Noms skavens : 
+
+Thramute, Ekritch, Queek, Throt, Morlocke, Churft, Skitice, Kritislik, Morskittar, Yuatek, Sneek, Skrittar, Kritislik, Paskrit, Throt, Izak, Griskit , Ghoritch, Scarskrex, Skrit, Ikit, Snikkit, Skabbicus, Snarlock 
