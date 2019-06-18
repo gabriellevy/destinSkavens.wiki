@@ -1,6 +1,6 @@
 ## Détermination du [nom](nom)
 
-## Détermination du lieu de naissance
+## Détermination du [lieu](lieu) de naissance
 
 ## Détermination du [clan](clan)
 Un clan au hasard parmi ceux listés
