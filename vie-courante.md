@@ -40,3 +40,7 @@ Votre clan a été apperçu comme une bonne proie par le clan [?] qui commence �
 Si chef de clan le joueur a le choix de vraiment attaquer ou pas
 Proba 1 sur 50
 Votre clan a identifié un clan qui semble une proie facile et prépare une guerre contre lui. [Guerre des clans !](guerres-de-clans)
+
+## Maladie grave
+Proba 0.005
+Au hasard parmi : Peste Noire, la Variole Rouge et les Yeux Purulents 
