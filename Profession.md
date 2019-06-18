@@ -25,6 +25,7 @@ Proba 0.05
 ### Servant de machine Skyre
 Si statut social < guerrier des clans
 Proba 0.02
+Détermination de la [machine](machine) au hasard
 
 ### Garde d'esclave
 Proba 0.008
