@@ -6,6 +6,14 @@ Si esclave 1 sur 3 de servir de provision
 Si skaven de classe guerrier des clans ou inférieur 1sur 10 de mourir de faim
 - 1 sur 15 : suffisamment grave pour qu'une guerre de régulation de population soit déclenchée ([guerre](guerres) au hasard)
 
+## Toxicomanie
+1 sur 200
+ + 1/10 chance si a déjà été toxico avant
+Devient accro 
+* au Skalm (1 sur 4)
+* à la malepierre (1 sur 2) : provoquera une mutation
+
+
 ## Rencontre avec un minotaure
 (ou autre monstre aléatoire ?)
 1 sur 300
