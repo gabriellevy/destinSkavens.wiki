@@ -23,9 +23,10 @@ Si statut social < guerrier des clans
 Proba 0.05
 
 ### Servant de machine Skyre
-Si statut social < guerrier des clans
-Proba 0.02
-Détermination de la [machine](machine) au hasard
+* Si statut social < guerrier des clans
+* Proba 0.02
+* Détermination de la [machine](machine) au hasard
+* Proba de contamination à la malepierre +0.04 par mois
 
 ### Garde d'esclave
 Proba 0.008
