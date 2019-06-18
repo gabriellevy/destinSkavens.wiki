@@ -4,6 +4,7 @@ Proba 1 sur 2000
 
 ### Espion dans le monde de la surface
 Proba 1 sur 5000
+À priori chez les humains qui sont les seuls vraiment facilement infiltrables et corruptibles
 
 ### Assassin
 Condition : fourrure noire, clan Eshin, entrainement long
