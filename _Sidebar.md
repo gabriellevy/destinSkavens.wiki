@@ -12,3 +12,4 @@
 * [clan](clan)
 * [Statut social](Statut-social)
 * [Mutations](mutations)
+* [Magie](Magie)
