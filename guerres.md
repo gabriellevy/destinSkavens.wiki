@@ -16,6 +16,8 @@ Objectif ?
 
 
 ## post batailles
+* massacre des chats et des chiens
+* grand festin
 
 ### Festin de la faim noire
 Si esclave 1 sur 4 de consommé comme provision
