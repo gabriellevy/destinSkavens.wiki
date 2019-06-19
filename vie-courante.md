@@ -1,4 +1,17 @@
 
+## Faire montre de respect envers un supérieur
+en public ou en privé
+liste de choix d'actions et de flatteries à suivre
+
+"Le respect est la clé de voûte de la culture des Skavens. Tous exigent respect et déférence de la part de ceux qui leur sont inférieurs. Si le fait de baisser le museau au niveau adéquat est déjà un excellent début, les individus de statut inférieur font également preuve de flatteries quotidiennes envers leurs supérieurs. Ces flatteries prennent bien des formes, mais sont d’ordinaires verbales. Émettre des euphémismes créatifs aux louanges de son supérieur est une véritable forme d’art dans bien des communautés de l’Empire Souterrain, en particulier au sein du Clan Skryre. Plus les compliments improvisés d’un homme-rat sont inventifs, plus il est susceptible de s’élever parmi ses pairs.
+
+Citons pour exemple « oui-oui, maître rusé-malin », « ô, potentat clément parmi les cléments », « tueur-tueur de choses-hommes », « chef brave-audacieux », etc.
+
+Devant leurs supérieurs, les Skavens doivent courber l’échine et les caresser dans le sens du poil, de peur qu’ils ne découvrent leurs plans visant à les faire chuter de leur piédestal. La flatterie est également très importante, bien qu’il ne faille pas sombrer dans l’obséquiosité ; la simple reconnaissance de leur grandeur sied davantage au langage sec des Skavens. Cependant, il n’y ni honte ni injure à verser dans la déférence. Les Chefs ont prouvé leur supériorité et leurs subalternes ont le devoir de se tenir à leurs place, tout comme eux ont le privilège de pouvoir les traiter comme s’ils ne valaient rien. Le but des Skavens n’est pas de se défaire de l’oppression de leurs maîtres, mais de prendre leur place. Dans l’attente, mieux vaut assumer son rang, mais rien ne les empêche de faire exactement la même chose à leurs propres sous-fifres. "
+
+## Occasion d'humilier ses subordonnés
+en public ou en privé
+cf ci dessus
 
 ## famine
 1 sur 30
