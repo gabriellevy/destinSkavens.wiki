@@ -24,4 +24,6 @@ forceDuClanEnnemi/[cf forces de [clan](clan)]
 
 
 # Fin de guerre
-Si le clan du héros a perdu alors celui ci, si il a survécu, devient automatiquement esclave du camps vainqueur et perd toutes ses possessions et tout son statut social.
+* Si le clan du héros a perdu alors celui ci, si il a survécu, devient automatiquement esclave du camps vainqueur et perd toutes ses possessions et tout son statut social.
+
+* Quand un chef de guerre Skaven victorieux l’emporte sur un clan adverse, il est courant de tuer et de dévorer tous les très jeunes Skavens qui sont restés dans les terriers capturés. On considère cela comme une sorte de dîner de victoire, garantissant de surcroît que la lignée de ce clan disparaîtra avec ses derniers rejetons. => Proba 1 sur 3 d'écrire ça après une fin de guerre, sans effet gameplay particulier
