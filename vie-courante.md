@@ -10,6 +10,7 @@ Citons pour exemple « oui-oui, maître rusé-malin », « ô, potentat clément
 Devant leurs supérieurs, les Skavens doivent courber l’échine et les caresser dans le sens du poil, de peur qu’ils ne découvrent leurs plans visant à les faire chuter de leur piédestal. La flatterie est également très importante, bien qu’il ne faille pas sombrer dans l’obséquiosité ; la simple reconnaissance de leur grandeur sied davantage au langage sec des Skavens. Cependant, il n’y ni honte ni injure à verser dans la déférence. Les Chefs ont prouvé leur supériorité et leurs subalternes ont le devoir de se tenir à leurs place, tout comme eux ont le privilège de pouvoir les traiter comme s’ils ne valaient rien. Le but des Skavens n’est pas de se défaire de l’oppression de leurs maîtres, mais de prendre leur place. Dans l’attente, mieux vaut assumer son rang, mais rien ne les empêche de faire exactement la même chose à leurs propres sous-fifres. "
 
 * se faire pisser dessus par le chef
+* baisser le museau
 
 ## Occasion d'humilier ses subordonnés
 en public ou en privé
