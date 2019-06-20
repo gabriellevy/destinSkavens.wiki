@@ -13,7 +13,9 @@ Quand on doit tirer une race ennemie pour déterminer contre qui on entre en gue
 Objectif ?
 
 
+## Situations diverses spécifiques
 
+"En 2387 C.I., les Skavens furent trahis par le prince Karsten de Waldenhof, un humain qui les employa pour saper les murs de l’inexpugnable Château Siegfried en Sylvanie, mais refusa de payer leur solde en Malepierre. En représailles, les Skavens s’en prirent à la ville de Waldenhof et repartirent avec tous les enfants de la communauté, jusqu’au dernier (Karsten fut finalement lynché). "
 
 ## post batailles
 * massacre des chats et des chiens
