@@ -1,3 +1,7 @@
+## Sacrifice rituel au rat cornu
+Proba 0.05
+Si esclave probabilité de lui être sacrifié : encore 0.05
+
 
 ## Faire montre de respect envers un supérieur
 en public ou en privé
