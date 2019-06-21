@@ -19,3 +19,21 @@ Proba 0.08
 
 ## Sous la Tilée
 Proba 0.08
+
+## Sous l'Arabie
+Proba 0.01
+
+## Sous les Terres sombres
+Proba 0.01
+
+## Sous la Tilée
+Proba 0.01
+
+## Sous les terres du Sud
+Proba 0.01
+
+## Sous Cathay
+Proba 0.005
+
+## Sous Naggaroth
+Proba 0.01
