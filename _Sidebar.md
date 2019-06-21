@@ -14,3 +14,4 @@
 * [Mutations](mutations)
 * [Magie](Magie)
 * [Malepierre](Malepierre)
+* [Blessures](Blessures)
