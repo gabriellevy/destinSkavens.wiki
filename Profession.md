@@ -9,6 +9,11 @@ statut social : 0
 Si statut social < guerrier des clans
 Proba 0.25
 
+### Bâtisseur de taudis
+statut social : 0
+Si statut social < guerrier des clans
+Proba 0.15
+
 ### Mineur
 statut social : 0
 Si statut social < guerrier des clans
