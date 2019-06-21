@@ -6,6 +6,39 @@ Proba 0.1
 Proba 0.05
 Proba +0,4 si Clan Moulder
 
+## Gouffre Noir
+Proba 0.002
+
+# Le Mont Bossu
+Proba 0.002
+
+# Sous Mousillon
+Proba 0.002
+
+# Sous Altdorf
+Proba 0.01
+
+# Sous Delbertz
+Proba 0.001
+
+# Sous Middenheim
+Proba 0.001
+
+# Fosse putride
+Proba 0.001
+
+# Mont Purulent
+Proba 0.001
+
+# Pic Fétide
+Proba 0.001
+
+# Fosse Bilieuse
+Proba 0.001
+
+# Puits-du-Queekz
+Proba 0.001
+
 ## Sous la Lustrie
 Proba 0.3
 
