@@ -2,7 +2,7 @@ Vie et mort d'un skaven.
 
 
 
-image::_https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg[hh]
+image::https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg[hh]
 
 
 ## trucs intéressants qu'il faudrait démêler
