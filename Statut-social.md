@@ -17,8 +17,9 @@ Les valeurs suivantes sont indicatives car le statut social ne dépend pas que d
 * 700 : prophète gris
 * 1000 : membre du conseil des treize
 
-## 'RespectSkaven'
-Une carac très importante aussi sera 'RespectSkaven' qui détermine si les autres skavens respectent le héros autant qu'il le mérite.
+## Peur
+Une carac très importante aussi sera la peur qui détermine si les autres skavens respectent le héros autant qu'il le mérite. En plus de s'ajouter à son statut social elle déterminera si il a plus ou moins de risque de se faire attaquer par ses subalternes (si il ne fait pas peur) ou par ses supérieurs (si il fait un peu trop peur).
 
-Par défaut elle doit être très proche de la valeur de son statut social donc de 0 à 1000.
-Si elle est bien plus bas il a toutes les chances de se faire renverser
+La valeur de peur idéale est égale au status social de son métier mais il n'y a pas de valeur complètement sûre chez les skavens.
+
+Calcul des agressions : 
