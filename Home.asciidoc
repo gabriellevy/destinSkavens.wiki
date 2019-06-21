@@ -2,4 +2,4 @@ Vie et mort d'un skaven.
 
 
 
-image::https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg[hh]
+image::_https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg[hh]
