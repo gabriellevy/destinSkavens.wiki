@@ -25,9 +25,7 @@ Proba 0.01
 
 ## Sous les Terres sombres
 Proba 0.01
-
-## Sous la Tilée
-Proba 0.01
+![](_https://bibliotheque-imperiale.com/images/thumb/f/f1/CloaqueSkaven.jpg/600px-CloaqueSkaven.jpg)
 
 ## Sous les terres du Sud
 Proba 0.01
