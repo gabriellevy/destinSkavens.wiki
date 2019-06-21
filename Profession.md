@@ -72,6 +72,11 @@ statut social : 180
 Risques de mutations + 0.05 (travail sur de la malepierre)
 Peut se créer des objets et des armes personnelles ?
 
+### Observateur et chasseur de malepierre
+statut social : 90
+Travaille dans un observatoire en surface pour repérer les météorites de malepierre qui chutent sur terre et aller les chercher. (taille approximative = un poing humain)
+Proba de voir une chute 0.01 par mois
+
 # Guerriers
 
 ### Coureur d’égouts
