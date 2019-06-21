@@ -69,3 +69,8 @@ Votre clan a identifié un clan qui semble une proie facile et prépare une guer
 ## Maladie grave
 Proba 0.005
 Au hasard parmi : Peste Noire, la Variole Rouge et les Yeux Purulents 
+
+## Décernement d'amulette de malepierre
+Si statut social > 350 && pas déjà d'amulette
+Proba 0.01
+_"Ces amulettes sont des morceaux de Malepierre bénis par le Rat Cornu qui ne sont décernés qu’aux plus puissants Skavens. Ces blocs grossièrement travaillés sont littéralement incrustés dans la chair du Skaven, en émergeant telle une excroissance osseuse. Si un Skaven vient à perdre un œil, il le remplacera souvent par une Amulette de Malepierre qui fera office d’organe de remplacement. Certaines amulettes sont ensorcelées afin de contenir un sort ou autre principe nuisible pour l’ennemi. "_
