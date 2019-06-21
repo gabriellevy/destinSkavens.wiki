@@ -1,0 +1,2 @@
+**Age** : Age du skaven (en mois)
+Cette valeur est bien sûr mise à jour régulièrement. Le mois est le temps de référence, on déterminé un événement par mois. Les événements particulièrement longs doivent ajouter des mois supplémentaires.
