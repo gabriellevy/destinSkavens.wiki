@@ -6,6 +6,7 @@
 * [guerres](guerres)
 * [Guerres de clan](guerres-de-clans)
 - Caracs
+* [De base](de-base)
 * [Fourrure](fourrure)
 * [profession](profession)
 * [Grades](grades)
