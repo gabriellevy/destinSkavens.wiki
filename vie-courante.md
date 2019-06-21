@@ -2,6 +2,14 @@
 Proba 0.05
 Si esclave probabilité de lui être sacrifié : encore 0.05
 
+##Droit à la reproduction
+Si Statut >=250
+Proba 0.4
+Une seule fois
+Félicitations votre statut dans la société vous donne droit à l'accouplement avec les femelles skavens. Puisse votre descendance être innombrable !
+http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
+
+
 ## Besoin d'un logement
 Proba 0.03
 Si statut social > 20 && < 200
@@ -39,6 +47,10 @@ Devant leurs supérieurs, les Skavens doivent courber l’échine et les caresse
 en public ou en privé
 cf ci dessus
 * leur uriner dessus
+
+## Accusé par un supérieur d'être responsable d'un échec
+Proba 0.06
+Si le skaven est assez doué en baratin ou trouve un moyen de se débarasser de l'accusateur il montera en grade, sinon il est en très mauvaise posture. Il peut aussi réussir à accuser un autre skaven de l'échec voire en profiter pour se débarasser d'un ennemi. 
 
 ## recevoir des richesses 
 * (pot de vin ?)
