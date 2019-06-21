@@ -66,6 +66,7 @@ Proba 1 sur 5000
 statut social : 90
 Proba 1 sur 5000
 Breuvage skaven, Skalm
+A base de malepierre ou pas
 
 ### Ingénieur
 statut social : 180
@@ -76,6 +77,12 @@ Peut se créer des objets et des armes personnelles ?
 statut social : 90
 Travaille dans un observatoire en surface pour repérer les météorites de malepierre qui chutent sur terre et aller les chercher. (taille approximative = un poing humain)
 Proba de voir une chute 0.01 par mois
+
+### Raffineur de malepierre
+statut social : 200
+petit sorcier
+risque de maladies
+Rapports avec tous les gros utilisateurs (magiciens, assassins, ingénieurs, prêtres de la peste)
 
 # Guerriers
 
