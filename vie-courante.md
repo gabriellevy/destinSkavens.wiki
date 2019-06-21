@@ -7,6 +7,7 @@ Proba 0.003
 Proba +0.009 si esclave
 Proba +0.01 si creuseur de galerie ou autre métier lié
 => tirer sur la table des blessures
+_![](https://bibliotheque-imperiale.com/images/thumb/2/26/In_to_the_Sewers.jpg/600px-In_to_the_Sewers.jpg)
 
 ## Faire montre de respect envers un supérieur
 en public ou en privé
