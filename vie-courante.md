@@ -2,6 +2,11 @@
 Proba 0.05
 Si esclave probabilité de lui être sacrifié : encore 0.05
 
+## Blessure lors d'un effondrement de galerie
+Proba 0.003
+Proba +0.009 si esclave
+Proba +0.01 si creuseur de galerie ou autre métier lié
+=> tirer sur la table des blessures
 
 ## Faire montre de respect envers un supérieur
 en public ou en privé
