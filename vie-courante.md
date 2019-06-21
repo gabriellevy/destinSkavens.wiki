@@ -2,6 +2,11 @@
 Proba 0.05
 Si esclave probabilité de lui être sacrifié : encore 0.05
 
+## Besoin d'un logement
+Proba 0.03
+Si statut social > 20 && < 200
+_"Les cités Skavens sont très denses d’un point de vue architectural, un nombre surprenant de bâtiments étant accumulé dans un espace réduit. Mais les Skavens ne sont pas de grands bâtisseurs ; ils ne voient les choses qu’à court terme et entassent les taudis à l’endroit désiré quand ils en ont besoin. Les hommes-rats sont plus enclins à s’emparer d’un logis qu’à en construire un. Et quand un gourbi voisin ne se prête pas au vol, ces créatures malveillantes ont vite fait de creuser dessous pour provoquer son effondrement. "_
+
 ## Migration dans l'empire souterrain
 Proba 0.03
 En faire un événement à part qui dure plusieurs mois
