@@ -9,6 +9,15 @@ Une seule fois
 Félicitations votre statut dans la société vous donne droit à l'accouplement avec les femelles skavens. Puisse votre descendance être innombrable !
 http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 
+## Vol d'une de vos possession
+Un skaven a pris un objet que le joueur avait marqué de son urine
+* [L'attaquer immédiatement ?](Combat)
+
+## un objet n'a quasiment pas d'odeur d'urine
+([objet](Objets) tiré au hasard)
+* le voler et l'emmener loin ?
+* pisser dessus discrètement et dire qu'il est à soit
+* ne rein faire
 
 ## Besoin d'un logement
 Proba 0.03
