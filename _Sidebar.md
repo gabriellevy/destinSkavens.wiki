@@ -5,6 +5,7 @@
 * [plans skavens](plans-skavens)
 * [guerres](guerres)
 * [Guerres de clan](guerres-de-clans)
+* [Grave rivalité personnelle](grave-rivalite-personnelle)
 - Caracs
 * [De base](de-base)
 * [Fourrure](fourrure)
