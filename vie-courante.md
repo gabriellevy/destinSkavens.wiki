@@ -9,11 +9,18 @@ Une seule fois
 Félicitations votre statut dans la société vous donne droit à l'accouplement avec les femelles skavens. Puisse votre descendance être innombrable !
 http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 
+## Razia d'esclaves
+Si guerrier ou maître d'escalve
+Proba 0.02
+événement spcifique d'une petite troupe qui doit éviter la guerre ouverte (proba supplémentaire pour les coureurs d'égoûts ?)
+
 ## Vol d'une de vos possession
+Proba 0.04
 Un skaven a pris un objet que le joueur avait marqué de son urine
 * [L'attaquer immédiatement ?](Combat)
 
 ## un objet n'a quasiment pas d'odeur d'urine
+Proba 0.1
 ([objet](Objets) tiré au hasard)
 * le voler et l'emmener loin ?
 * pisser dessus discrètement et dire qu'il est à soit
