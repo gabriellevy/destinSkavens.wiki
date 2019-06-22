@@ -13,6 +13,7 @@ http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 Si guerrier ou maître d'escalve
 Proba 0.02
 événement spcifique d'une petite troupe qui doit éviter la guerre ouverte (proba supplémentaire pour les coureurs d'égoûts ?)
+Peut être équipé d'un attrape chose : http://bibliotheque-imperiale.com/index.php/Arsenal_Skaven
 
 ## Vol d'une de vos possession
 Proba 0.04
