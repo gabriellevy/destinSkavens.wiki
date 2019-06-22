@@ -14,6 +14,7 @@ http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 Proba 0.03
 Si statut social > 20 && < 200
 _"Les cités Skavens sont très denses d’un point de vue architectural, un nombre surprenant de bâtiments étant accumulé dans un espace réduit. Mais les Skavens ne sont pas de grands bâtisseurs ; ils ne voient les choses qu’à court terme et entassent les taudis à l’endroit désiré quand ils en ont besoin. Les hommes-rats sont plus enclins à s’emparer d’un logis qu’à en construire un. Et quand un gourbi voisin ne se prête pas au vol, ces créatures malveillantes ont vite fait de creuser dessous pour provoquer son effondrement. "_
+* si le joueur sabote un logement mais que la victime survit et le repère il a maintenant un [ennemi mortel](grave-rivalite-personnelle)
 
 ## Migration dans l'empire souterrain
 Proba 0.03
@@ -42,6 +43,7 @@ Devant leurs supérieurs, les Skavens doivent courber l’échine et les caresse
 
 * se faire pisser dessus par le chef
 * baisser le museau
+* si le joueur joue trop au rebelle et est insolent son chef devient un [redoutable ennemi](grave-rivalite-personnelle)
 
 ## Occasion d'humilier ses subordonnés
 en public ou en privé
@@ -51,6 +53,7 @@ cf ci dessus
 ## Accusé par un supérieur d'être responsable d'un échec
 Proba 0.06
 Si le skaven est assez doué en baratin ou trouve un moyen de se débarasser de l'accusateur il montera en grade, sinon il est en très mauvaise posture. Il peut aussi réussir à accuser un autre skaven de l'échec voire en profiter pour se débarasser d'un ennemi. 
+* si le joueur ne se soumet pas ou pire, si il se rebelle publiquement il a un [ennemi mortel](grave-rivalite-personnelle)
 
 ## recevoir des richesses 
 * (pot de vin ?)
