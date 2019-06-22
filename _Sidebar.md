@@ -6,6 +6,7 @@
 * [guerres](guerres)
 * [Guerres de clan](guerres-de-clans)
 * [Grave rivalité personnelle](grave-rivalite-personnelle)
+* [Combat](Combat)
 - Caracs
 * [De base](de-base)
 * [Fourrure](fourrure)
