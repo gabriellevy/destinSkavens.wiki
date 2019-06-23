@@ -9,6 +9,14 @@ Une seule fois
 Félicitations votre statut dans la société vous donne droit à l'accouplement avec les femelles skavens. Puisse votre descendance être innombrable !
 http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 
+## Récompensé par l'obtention d'armes skyre
+Si statut > 250
+Proba 0.01 (+0.04 si clan Skyre)
+cf http://bibliotheque-imperiale.com/index.php/Technomage
+ajouter des événements de guerre liés à ces armes ? Créer un mini système de combat ?
+http://bibliotheque-imperiale.com/index.php/Arsenal_Skaven
+Globe de vent toxique, mini lance-flamme, malelame, pistolet à malefoudre
+
 ## Rébellion dans le clan
 [Guerre civile de clan](Guerre-civile-de-clan)
 Proba 0.001
