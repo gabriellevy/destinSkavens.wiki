@@ -5,8 +5,7 @@ Cette aventure est très largement une affaire de lutte permanente pour la survi
 
 Un "tour" par mois. En l'absence d'un événement majeur un événement aléatoire est déterminé chaque mois et le personnage vieillit. Sachant que l'espérance de vie d'un skaven est d'environ 20 ans et que le jeu commence à l'adolescence (à 5 ans) on peut estimer qu'il y aura 15*12=180 tours
 
-image::https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg
-
+_https://bibliotheque-imperiale.com/images/thumb/5/5e/AvenementDuRatCornu.jpg/1000px-AvenementDuRatCornu.jpg
 
 ## trucs intéressants qu'il faudrait démêler
 
