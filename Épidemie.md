@@ -1,2 +1,2 @@
 Si espion
-Tirer au hasard la [maladie](maladie)
+Tirer au hasard la [maladie](maladies)
