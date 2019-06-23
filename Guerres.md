@@ -24,3 +24,5 @@ Objectif ?
 ### Festin de la faim noire
 Si esclave 1 sur 4 de consommé comme provision
 
+## Fin de guerre
+* [événement générique de fin de guerre](événement-fin-guerre)
