@@ -9,6 +9,10 @@ Une seule fois
 Félicitations votre statut dans la société vous donne droit à l'accouplement avec les femelles skavens. Puisse votre descendance être innombrable !
 http://bibliotheque-imperiale.com/index.php/Femelle_Skaven
 
+## Rébellion dans le clan
+[Guerre civile de clan](Guerre-civile-de-clan)
+Proba 0.001
+
 ## Razia d'esclaves
 Si guerrier ou maître d'escalve
 Proba 0.02
