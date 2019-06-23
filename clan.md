@@ -5,6 +5,7 @@ Seigneur : Kratch, griffe de la damnation
 Puissance : 400
 * Double la proba d'avoir une fourrure noire puis d' être une vermine de choc
 * Plus de proba de raids sur des gobelins
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwj6uIq6rYDjAhUKA2MBHXN4D9wQjRx6BAgBEAU&url=https%3A%2F%2Fwarhammerfantasy.fandom.com%2Fwiki%2FClan_Rictus&psig=AOvVaw1tPv1lt_zLcrmxbmSWi7dM&ust=1561405105710218)
 
 ## Mors
 Seigneur : Ronj Creuse les terriers
