@@ -14,47 +14,69 @@ Puissance : 800
 Meilleur équipement
 Plus de loyauté
 
+![](https://bibliotheque-imperiale.com/images/thumb/c/c4/BanniereMors.jpg/300px-BanniereMors.jpg)
+
 ## Skab
 Seigneur : Griznekt Fourrage-les-hommes
 Puissance : 450
 * Double la proba d'avoir une fourrure noire puis d' être une vermine de choc
+
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/6/64/Warhammer_Skaven_Banner.png/revision/latest?cb=20161118023346)
 
 ## Pestilens
 Seigneur : Nurglitch VII
 Puissance : 900
 Confrérie de la peste
 
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/f/fb/Warhammer_Clan_Pestilen_Banner.png/revision/latest?cb=20161125080626)
+
 ## Septik
 Puissance : 200
 Confrérie de la peste
+
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/e/ef/Clan_Septik_Banner.jpg/revision/latest?cb=20161114232254)
 
 ## Skrat
 Puissance : 200
 Confrérie de la peste
 
+![](http://static.cdn.ea.com/battlelog/prod/emblems/320/880/2832655241420142880.jpeg?v=1345416366.84)
+
 ## Gratzz
 Puissance : 200
 Confrérie de la peste
+
+![](https://1d4chan.org/images/thumb/3/3a/Clan_Gritus.jpg/400px-Clan_Gritus.jpg)
 
 ## Morbidus
 Seigneur : Grotchrot
 Puissance : 200
 Confrérie de la peste
 
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/9/93/Clan_Morbidus.png/revision/latest?cb=20161125195107)
+
 ## Scorbut
 Seigneur : Vrisk Gratte le fer
 Clan de navigateurs
 
+![](https://bibliotheque-imperiale.com/images/thumb/3/39/LesBannieresClanScorbut.jpg/300px-LesBannieresClanScorbut.jpg)
+
 ## Krizzor
+
+![](https://bibliotheque-imperiale.com/images/thumb/2/29/BanniereClanKrizzor.jpg/150px-BanniereClanKrizzor.jpg)
 
 ## Liskit
 
+![](https://1d4chan.org/images/thumb/a/ad/Clan_Vrrtkin.jpg/400px-Clan_Vrrtkin.jpg)
+
 ## Festus
+
+![](https://1d4chan.org/images/9/9c/Clan_Septik.jpg)
 
 ## Raklur
 Voleurs et charognards
 
-## 
+![](https://bibliotheque-imperiale.com/images/thumb/2/27/BanniereClanRaklur.jpg/150px-BanniereClanRaklur.jpg)
 
 ## Eshin
 Seigneur : Sneek sombre nuit
@@ -62,23 +84,33 @@ Puissance : 900
 Proba de fourrure noire *3
 Proba de coureur nocturne *10
 
+![](https://gamepedia.cursecdn.com/totalwarhammer_gamepedia/b/b3/Wh2_main_skv_clan_eshin_crest.png?version=4ffcfdf457c4c7fe2c2178302e16f5f4)
+
 ## Moulder
 Seigneur : Verminkin le bouffi
 Puissance : 900
 
+![](https://1d4chan.org/images/thumb/0/09/Clan_Moulder.jpg/300px-Clan_Moulder.jpg)
+
 ## Skyre
 Seigneur : Morskittar
 Puissance : 1000
+
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/4/46/Warhammer_Clan_Skyre_Banner.png/revision/latest?cb=20161125074030)
 
 ## Mordkin
 Puissance : 150
 Fourrure teinte
 obsédés par la mort et les ossements
 
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/5/59/Clan_Mordkin.png/revision/latest?cb=20161123233817)
+
 ## Grutnik
 Puissance : 250
 Fourrure teinte
 Gros accès à la malepierre
+
+![](https://vignette.wikia.nocookie.net/warhammerfb/images/c/cb/Clan_Grutnik.png/revision/latest?cb=20161123235848)
 
 ## Charogne
 
@@ -86,3 +118,4 @@ Gros accès à la malepierre
 Vivent sous une chaîne volcanique, arme en obsidienne
 pelage teint en rouge
 
+![](https://1d4chan.org/images/thumb/d/db/Clan_Volkn.jpg/400px-Clan_Volkn.jpg)
