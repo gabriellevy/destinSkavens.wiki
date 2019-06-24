@@ -25,6 +25,10 @@ Globe de vent toxique, mini lance-flamme, malelame, pistolet à malefoudre
 [Guerre civile de clan](Guerre-civile-de-clan)
 Proba 0.001
 
+## Révolte d'esclaves
+Proba 0.008
+[révolte d'esclave](revolte-esclave)
+
 ## Razia d'esclaves
 Si guerrier ou maître d'escalve
 Proba 0.02
