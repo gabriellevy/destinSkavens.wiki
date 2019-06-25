@@ -32,8 +32,9 @@ Confrérie de la peste
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/f/fb/Warhammer_Clan_Pestilen_Banner.png/revision/latest?cb=20161125080626)
 
 ## Septik
-Puissance : 200
-Confrérie de la peste
+* Puissance : 200
+* Confrérie de la peste
+* Le Clan Septik jura fidélité au Clan Pestilens au cours de la Première Guerre Civile. Ce sont les adeptes les plus fanatiques de la Confrérie de la Peste, des zélotes enragés dans la ferveur rivalise avec celle de leurs maîtres du Clan Pestilens. Son seigneur actuel est le fanatique Eskarre le Croûteux.
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/e/ef/Clan_Septik_Banner.jpg/revision/latest?cb=20161114232254)
 
