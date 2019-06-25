@@ -14,6 +14,7 @@ Seigneur : Ronj Creuse les terriers
 Puissance : 800
 Meilleur équipement
 Plus de loyauté
+* Description : Les Skavens du Clan Mors sont considérés comme des arrivistes par les Clans Majeurs. Grâce à ses récentes victoires et à sa prodigieuse expansion, le clan rivalise avec les Clans Eshin, Pestilens, Moulder et même Skryre en matière de pouvoir et d’influence. Le clan est dirigé par le seigneur Ronj Creuse-les-Terriers.
 
 ![](https://bibliotheque-imperiale.com/images/thumb/c/c4/BanniereMors.jpg/300px-BanniereMors.jpg)
 
@@ -25,9 +26,10 @@ Puissance : 450
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/6/64/Warhammer_Skaven_Banner.png/revision/latest?cb=20161118023346)
 
 ## Pestilens
-Seigneur : Nurglitch VII
-Puissance : 900
-Confrérie de la peste
+* Seigneur : Nurglitch VII
+* Puissance : 900
+* Confrérie de la peste
+* Description : Ravagés par la maladie, contagieux, les Skavens du Clan Pestilens sont des adorateurs dévots du Rat Cornu. Bien qu’ils reconnaissent les autres attributs du dieu, ils se focalisent sur son pouvoir de créer, de contrôler et de répandre des épidémies. Il s'agit d'un dans 4 clans majeurs et d'une arme précieuse pour les skavens tant pour leur fanatisme que pour leur capacité à créer et utiliser des maladies.
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/f/fb/Warhammer_Clan_Pestilen_Banner.png/revision/latest?cb=20161125080626)
 
