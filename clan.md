@@ -5,6 +5,7 @@ Seigneur : Kratch, griffe de la damnation
 Puissance : 400
 * Double la proba d'avoir une fourrure noire puis d' être une vermine de choc
 * Plus de proba de raids sur des gobelins
+* Description : Le clan est dirigé par le seigneur Kratch Griffe de Damnation. La proximité de tribus de Gobelins de la Nuit fournit au Clan Rictus une source d’esclaves quasi inépuisable, assurant la richesse du clan. Le Clan Rictus possède également une forte proportion de Vermines de Choc. La marque distinctive du Clan Rictus est tracée en rouge vif (la plupart du temps avec du sang d’esclave, la teinte est donc variable).
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/b/b5/Warhammer_Clan_Rictus.png/revision/latest?cb=20170407222301)
 
