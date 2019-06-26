@@ -87,6 +87,7 @@ Seigneur : Sneek sombre nuit
 Puissance : 900
 Proba de fourrure noire *3
 Proba de coureur nocturne *10
+* Description : Le Clan Eshin est renommé pour sa discrétion et sa ruse, pour ses nombreuses armes inhabituelles et exotiques, et pour sa capacité à tuer rapidement et efficacement.
 
 ![](https://gamepedia.cursecdn.com/totalwarhammer_gamepedia/b/b3/Wh2_main_skv_clan_eshin_crest.png?version=4ffcfdf457c4c7fe2c2178302e16f5f4)
 
