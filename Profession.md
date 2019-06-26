@@ -83,6 +83,12 @@ statut social : 90
 Travaille dans un observatoire en surface pour repérer les météorites de malepierre qui chutent sur terre et aller les chercher. (taille approximative = un poing humain)
 Proba de voir une chute 0.01 par mois
 
+### Médecin
+statut social 240
+Proba 0.001
+Si Moulder proba +0.01
+* montée de niveau possible vers les médecins personnels des grands seigneurs => double le statut
+
 ### Raffineur de malepierre
 statut social : 200
 petit sorcier
