@@ -91,8 +91,9 @@ Proba de coureur nocturne *10
 ![](https://gamepedia.cursecdn.com/totalwarhammer_gamepedia/b/b3/Wh2_main_skv_clan_eshin_crest.png?version=4ffcfdf457c4c7fe2c2178302e16f5f4)
 
 ## Moulder
-Seigneur : Verminkin le bouffi
-Puissance : 900
+* Seigneur : Verminkin le bouffi
+* Puissance : 900
+* Description : Le Clan Moulder a fait de Malefosse, loin au nord de Praag, son foyer et son repaire. La proximité des Désolations du Chaos combinée aux importantes réserves de Malepierre, ont fait de cette métropole grouillant de Skavens un réceptacle pour les énergies corruptrice du Chaos, et c’est le potentiel extraordinaire de ce matériau qu’exploitent les Maîtres Corrupteurs au cours d’effroyables expériences à mi-chemin en l’intervention chirurgicale démente et la Magie. Le résultat est une production en série d'abomnations redoutables qui rendent non seulement le clan très puissant militairement mais aussi très riches car ses créatures s'achètent à prix d'or.
 
 ![](https://1d4chan.org/images/thumb/0/09/Clan_Moulder.jpg/300px-Clan_Moulder.jpg)
 
