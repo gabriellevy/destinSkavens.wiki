@@ -2,7 +2,13 @@
 Promotion : 
 Si > 600 devient assassin après une mission d'assassinat de test final
 
-Ces événements s'ajoutent à ceux de la vie courante skaven :
+Armes etobjets à garder en tête : 
+* étoiles de jet en malepierre
+* lames empoisonnées
+* bombes à retardement
+* bombes fumigènes
+
+# Ces événements s'ajoutent à ceux de la vie courante skaven :
 
 ## Mission d'assassinat skaven
 Si assassin
