@@ -109,22 +109,22 @@ Puissance : 1000
 ## Mordkin
 Puissance : 150
 Fourrure teinte
-obsédés par la mort et les ossements
+* Description : Le Clan Mordkin faisait partie des Clans Guerriers qui combattirent les légions de Morts-Vivants de Nagash. Inspirés par la vue terrifiante des morts en marche, et désireux d’intimider leurs rivaux, les Skavens du Clan Mordkin se mirent à se parer des os de leurs ennemis.
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/5/59/Clan_Mordkin.png/revision/latest?cb=20161123233817)
 
 ## Grutnik
 Puissance : 250
 Fourrure teinte
-Gros accès à la malepierre
+* L’immense pouvoir du Clan Grutnik provient des formidables gisements de Malepierre se trouvant sous son repaire dans les montagnes. Le Clan Grutnik dispose de tant de Malepierre qu’elle est incorporée aux alliages des armes et des armures des guerriers du clan. Certains font étalage de leur richesse en se parant de pépites brutes, sous forme de colifichets, de talismans, voire en remplacement d’un dent ou même d’un œil. 
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/c/cb/Clan_Grutnik.png/revision/latest?cb=20161123235848)
 
 ## Charogne
 
 ## Volkn
-Vivent sous une chaîne volcanique, arme en obsidienne
-pelage teint en rouge
+* puissance 100
+* Le Clan Volkn demeure dans les terriers de la forteresse taillés au cœur de la Montagne de Feu. Tous les membres du clan sont marqués à leur naissance et ses combattants se teignent le pelage d’un rouge soutenu. Les guerriers du Clan Volkn brandissent des lames d’obsidienne noire, qu’ils extraient des profondeurs de leurs tanières volcaniques.
 
 ![](https://1d4chan.org/images/thumb/d/db/Clan_Volkn.jpg/400px-Clan_Volkn.jpg)
 
