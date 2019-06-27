@@ -126,3 +126,12 @@ Vivent sous une chaîne volcanique, arme en obsidienne
 pelage teint en rouge
 
 ![](https://1d4chan.org/images/thumb/d/db/Clan_Volkn.jpg/400px-Clan_Volkn.jpg)
+
+
+# LES SUIVANTS N'ONT PAS ENCORE ÉTÉ AJOUTÉS
+
+## Treecherik
+* mêmes effets que le clan Eshin au niveau métiers
+* Proba + 0.05 de [Grave rivalité personnelle](grave-rivalite-personnelle)
+* Decsription : Les Skavens du Clan Treecherik sont des vassaux du Clan Eshin. Ce sont des meurtriers perfides, indignes de confiance - même en comparaison des standards douteux des Skavens. 
+![](https://bibliotheque-imperiale.com/images/thumb/6/6d/BanniereClanTreecherik.jpg/150px-BanniereClanTreecherik.jpg)
