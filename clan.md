@@ -61,7 +61,8 @@ Confrérie de la peste
 
 ## Scorbut
 Seigneur : Vrisk Gratte le fer
-Clan de navigateurs
+* ajouter les métiers de rameurs, marins, pirates, capitaines !
+* Description : Les Skavens du Clan Scorbut sont une bande de naufrageurs galeux et nombre d’entre eux portent les stigmates de leurs profession (borgnes, manchots, etc.) Le Clan Scorbut contrôle la plus grande Flotte des Clans, au mouillage dans l’anse souterraine du Port de l’Échine.
 
 ![](https://bibliotheque-imperiale.com/images/thumb/3/39/LesBannieresClanScorbut.jpg/300px-LesBannieresClanScorbut.jpg)
 
