@@ -1,6 +1,7 @@
 # Caracs principales d'un métier
 * la valeur bonus de statut social qu'il fournit
 * proba de l'avoir à la majorité
+* Une carac associée appelée GradeProfession peut avoir des effets selon le métier (impliquant essentiellement une promotion à une profession supérieure)
 
 # Classes laborieuses
 
