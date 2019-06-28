@@ -31,7 +31,8 @@ Proba 0.001
 Proba 0.001
 
 # Pic Fétide
-Proba 0.001
+Proba 0.01
+* Description : Le Pic Fétide est un des trois repaires Skavens qui occupent une position centrale dans les Voûtes. Cette tanière abrite un nombre assez important de Prophètes Gris, ainsi que des clans inféodés au Clan Skryre.
 
 # Fosse Bilieuse
 Si Clan Scruten
@@ -74,3 +75,6 @@ Proba 0.005
 
 ## Sous Naggaroth
 Proba 0.01
+
+## Cité des Piliers
+Anciennent la puissante forteresse naine Karak aux Huit Pics cette tannière est celle du clan Mors qui l'a conquise de haute lutte contre les nains et les peaux vertes.
