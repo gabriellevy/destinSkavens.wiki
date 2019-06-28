@@ -34,7 +34,9 @@ Proba 0.001
 Proba 0.001
 
 # Fosse Bilieuse
-Proba 0.001
+Si Clan Scruten
+Proba 0.05
+* Description : Ce repaire du clan Scruten se trouve dans les Marais putrides près de Marienburg.
 
 # Puits-du-Queekz
 Si clan Skaar
