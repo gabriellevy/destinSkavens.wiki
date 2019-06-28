@@ -37,7 +37,10 @@ Proba 0.001
 Proba 0.001
 
 # Puits-du-Queekz
-Proba 0.001
+Si clan Skaar
+Proba 0.01
+* Proba mineur +0.2
+* proba séisme (vie courante) +0.05
 
 ## Sous la Lustrie
 Proba 0.3
