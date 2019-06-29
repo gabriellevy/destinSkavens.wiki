@@ -3,8 +3,8 @@ Proba 0.1
 ![](_https://bibliotheque-imperiale.com/images/thumb/8/84/Cit%C3%A9eSkaven.jpg/600px-Cit%C3%A9eSkaven.jpg)
 
 ## Malefosse
-Proba 0.05
-Proba +0,4 si Clan Moulder
+si Clan Moulder
+Proba +0,2 
 
 ## Gouffre Noir
 Proba 0.002
