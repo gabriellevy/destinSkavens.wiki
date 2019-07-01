@@ -1,4 +1,4 @@
-* texte [résumé de naissa](résumé-de-naissance)
+* texte [résumé de naissance](résumé-de-naissance)
 
 ---------------------
 quand le wiki sera complété : 
