@@ -1,4 +1,4 @@
-* fourrure
+* texte [résumé de naissa](résumé-de-naissance)
 
 ---------------------
 quand le wiki sera complété : 
