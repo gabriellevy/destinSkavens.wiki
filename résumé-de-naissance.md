@@ -12,5 +12,7 @@ Votre fourrure est [Fourrure]
 C'est le signe des tueurs. Vous êtes promis à un avenir glorieux et sanglant.
 C'est le signe des maîtres et des magiciens. Vos frères ont toujours senti confusément que vous leur étiez supérieur. Il est temps de l'assumer et de les écraser de votre talent exceptionnel.
 
+Vous mesurez [calcul de la taille] de haut. [Si supérieur à x, statut social ++] C'est une très grande taille qui vous aidera assurément à arriver à vos fins.
+
 Vous approchez de votre 5ème année. Bientôt un adulte. Beaucoup de vos frères n'ont pas survécu jusque là. Qu'ils soient morts de maladie, de faim, ou juste dévorés par d'autres skavens, ils n'étaient sans doute pas dignes de survivre. Vous par contre avez été assez vigoureux pour téter jusqu'à atteindre une taille qui vous met presque à l'abri des gloutons. Une remarquable carrière vous attend ! Qui sait ? Peut-être que bientôt vous serez un des seigneurs de la ruine et mènerez votre peuple à l'assaut des peuples de la surface.
 
