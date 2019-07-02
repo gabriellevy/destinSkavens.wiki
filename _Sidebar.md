@@ -24,3 +24,4 @@
 * [Objets](Objets)
 - Événements de profession
 * [assassin/coureur d'égoûts](assassin-coureurs)
+* [Technomage](Technomage)
