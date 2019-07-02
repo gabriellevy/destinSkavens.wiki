@@ -101,8 +101,10 @@ Proba de coureur nocturne *10
 ![](https://1d4chan.org/images/thumb/0/09/Clan_Moulder.jpg/300px-Clan_Moulder.jpg)
 
 ## Skyre
-Seigneur : Morskittar
-Puissance : 1000
+* Seigneur : Morskittar
+* Puissance : 1000
+* Description : Sans nul doute, le Clan Skryre est le plus riche et le plus puissant de tous les Clans Majeurs. Sa force repose autant sur les artifices que sur la sorcellerie. L’essentiel de sa technologie est tourné vers la guerre, mêlant en égale mesure Magie et Malepierre pour créer des armes qui n’ont pas leur pareil dans le Vieux Monde. Ses membres, aussi appelés Technomages, sont les inventeurs de machines infernales et destructrices. Beaucoup sont de véritables sorciers capables de manipuler les Vents de Magie et de les emprisonner dans des créations mécaniques.
+* Proba de naître à Skarogne : +1.0
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/4/46/Warhammer_Clan_Skyre_Banner.png/revision/latest?cb=20161125074030)
 
@@ -136,3 +138,5 @@ Fourrure teinte
 * Proba + 0.05 de [Grave rivalité personnelle](grave-rivalite-personnelle)
 * Decsription : Les Skavens du Clan Treecherik sont des vassaux du Clan Eshin. Ce sont des meurtriers perfides, indignes de confiance - même en comparaison des standards douteux des Skavens. 
 ![](https://bibliotheque-imperiale.com/images/thumb/6/6d/BanniereClanTreecherik.jpg/150px-BanniereClanTreecherik.jpg)
+
+?? Clan Liskit
