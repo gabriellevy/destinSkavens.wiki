@@ -1,4 +1,4 @@
-* texte [résumé de naissance](résumé-de-naissance)
+* calcul du [statut social](Statut-social) (en prenant en compte la taille etc..) et ptêtre la différence entre statut de base calculé et statut ressenti alentour.
 
 ---------------------
 quand le wiki sera complété : 
