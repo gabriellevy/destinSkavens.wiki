@@ -9,3 +9,9 @@ Ex :
 # Relations entre skavens
 Un skaven n'a pas d'amis et pas de réel alliés. On garde comme carac éventuelle ses supériers, ses subordonnés, et surtout ses ennemis récurrents (faire des événements à ce sujet...)
 cf en particulier [Statut social](statut-social)
+
+# Récompense
+Parfois des événements stipulent une récompense pour le skaven pour telle ou telle raison. Cette récompense est tirée au hasard parmi les suivantes : 
+* statut social + 20
+* promotion (si c'est possible dans son métier)
+* récompense de métier (cf métier du skaven)
