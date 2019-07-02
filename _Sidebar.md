@@ -23,5 +23,5 @@
 * [Blessures](Blessures)
 * [Objets](Objets)
 - Événements de profession
-* [assassin/coureur d'égoûts](assassin-coureurs)
+* [assassin/coureur d'égoûts](Événements-d'assassins-et-coureurs)
 * [Technomage](Technomage)
