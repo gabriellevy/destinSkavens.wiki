@@ -143,8 +143,8 @@ Proba 0.09
 ### Technomage
 statut social : 240
 Si fourrure blanche
-Proba 0.0002
-+ 0.01 si Skyre
+* Proba 0.0 + 0.01 si Skyre
+* [événements de carrière](Technomage)
 
 ### Prophète gris
 statut social : 600
