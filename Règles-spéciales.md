@@ -13,5 +13,5 @@ cf en particulier [Statut social](statut-social)
 # Récompense
 Parfois des événements stipulent une récompense pour le skaven pour telle ou telle raison. Cette récompense est tirée au hasard parmi les suivantes : 
 * statut social + 20
-* promotion (si c'est possible dans son métier)
+* GradeProfession + 50 (si c'est possible dans son métier, ça peut entrainer une promotion)
 * récompense de métier (cf métier du skaven)
