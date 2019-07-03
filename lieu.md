@@ -1,10 +1,13 @@
 ## Skarogne
-Proba 0.1
+* Proba 0.05 + 0.5 si Clan Skyre + 0.5 si clan Moulder + 0.4 si clan Eshin + 0.3 si clan Pestilens + 0.2 si Clan Mors
+* Description : Inconnue du monde, la méphitique capitale des Skavens, Skarogne, est le cœur démoniaque de l’Empire Souterrain des hommes-rats et la source de la perfidie du Rat Cornu. Les ruines de ce qui fut une cité florissante ont été phagocytées et englouties par les fondrières du marais nauséabond et putride qui les entouraient, reliques des hommes qui vécurent ici et symbole de la corruption et de l’entropie semée par les skavens.
+
 ![](_https://bibliotheque-imperiale.com/images/thumb/8/84/Cit%C3%A9eSkaven.jpg/600px-Cit%C3%A9eSkaven.jpg)
+https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne.jpg
 
 ## Malefosse
-si Clan Moulder
-Proba +0,2 
+* Proba 0 + si Clan Moulder Proba +0,2 
+* Description : Au nord, dans les terres désolées que l’on nomme le Pays des Trolls, se trouvent les infernaux enclos du Clan Moulder. Leur citadelle, Malefosse, est creusée dans les parois déchiquetées et le fond d’un abîme situé sur les contreforts septentrionaux des Montagnes du Bord du Monde. Des fumerolles y mêlent leurs vapeurs soufrées à l’odeur infecte de la vermine et des excréments. Cependant, la terrible cacophonie qui résonne entre les falaises de ce gouffre est pire que ces odeurs pestilentielles. Les grognements, les cris et les hurlements qui constituent cette clameur incessante sont comme les plaintes de milliers d’âmes en peine. Ce n’est pas sans raison que Malefosse est parfois surnommée la porte des enfers. 
 
 ## Gouffre Noir
 Proba 0.002
