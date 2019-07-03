@@ -29,8 +29,10 @@ Castré
 ### Récolteur de nourriture des marais
 statut social : 0
 Si statut social < guerrier des clans
-Si Habitant de Skarogne
-Proba 0.1
+Proba 0.05
+Si Lieu::Skarogne Proba +0.1
+https://bibliotheque-imperiale.com/index.php/Skarogne
+
 
 ### Docker
 statut social : 0
