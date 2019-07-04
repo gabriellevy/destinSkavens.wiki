@@ -6,4 +6,4 @@ https://fr.fantasynamegenerators.com/warhammer-noms-de-skavens.php
 
 ---------------
 pas ajouté : 
-Scarskrex, Gratte-Ombre, Thratquee, 
+Scarskrex, Gratte-Ombre, Thratquee, Skrattch, Rusk, Poxtix, Gashslik, Staabnash, Naktwitch preneur de nez, Quilisk, Viskitt brûle-croc, Nikkit
