@@ -10,7 +10,9 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Description : Au nord, dans les terres désolées que l’on nomme le Pays des Trolls, se trouvent les infernaux enclos du Clan Moulder. Leur citadelle, Malefosse, est creusée dans les parois déchiquetées et le fond d’un abîme situé sur les contreforts septentrionaux des Montagnes du Bord du Monde. Des fumerolles y mêlent leurs vapeurs soufrées à l’odeur infecte de la vermine et des excréments. Cependant, la terrible cacophonie qui résonne entre les falaises de ce gouffre est pire que ces odeurs pestilentielles. Les grognements, les cris et les hurlements qui constituent cette clameur incessante sont comme les plaintes de milliers d’âmes en peine. Ce n’est pas sans raison que Malefosse est parfois surnommée la porte des enfers. 
 
 ## Gouffre Noir
-Proba 0.002
+* Proba 0.0 + 0.1 si Eshin + 0.1 si Pestilens + 0.05 si Moulder + 0.05 si Flem
+* Probas de guerres de clan +0.05
+* Description : Le Gouffre Noir est un réseau d’à-pics et de grottes situé dans une faille qui longe l’extrémité septentrionale du Massif d’Orquemont en Bretonnie. Cette une zone de cnflits entre divers clans skavens.
 
 # Le Mont Bossu
 Proba 0.002
