@@ -6,4 +6,4 @@ https://fr.fantasynamegenerators.com/warhammer-noms-de-skavens.php
 
 ---------------
 pas ajouté : 
-Scarskrex, Gratte-Ombre, 
+Scarskrex, Gratte-Ombre, Thratquee, 
