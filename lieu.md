@@ -18,8 +18,9 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Proba 0.0002 + 0.4 sir Clan Rictus
 * Description : Le Mont Bossu est la plus grande des Forteresses Skavens situées dans les Terres Sombres et le seul carrefour du Cloaque permettant l’accès à cette région. La principale fonction de cette forteresse est de fournir au Cloaque des esclaves Gobelins et de rechercher des filons de fer et de cuivre pour les forges du Clan Rictus. 
 
-# Sous Mousillon
-Proba 0.002
+# Mousillon
+* Proba 0.0 + 0.2 si Pestilens + 0.2 si Clan Flem
+* Description : Il existe depuis longtemps en Moussillon un repaire de quelques 55 000 Skavens du Clan Pestilens (accompagné d’une petite communauté du Clan Flem) appelé la Treizième Griffe. Ils s'y trouvent depuis la grande peste qu'ils y ont provoqué et qui a anéanti la quasi totalité de la population du duché.
 
 # Sous Altdorf
 Proba 0.01
