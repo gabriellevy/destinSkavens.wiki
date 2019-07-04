@@ -23,7 +23,8 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Description : Il existe depuis longtemps en Moussillon un repaire de quelques 55 000 Skavens du Clan Pestilens (accompagné d’une petite communauté du Clan Flem) appelé la Treizième Griffe. Ils s'y trouvent depuis la grande peste qu'ils y ont provoqué et qui a anéanti la quasi totalité de la population du duché.
 
 # Sous Altdorf
-Proba 0.01
+* Proba 0.005 + 0.15 si Skyre, +0.1 si Moulder + 0.1 si Pestilens + 0.15 si Eshin + 0.1 si Mors + 0.1 si Skaul +0.1 si Skab
+* Description : la population humaine importante d'Altdorf permet aux skavens de pratiquer des enlèvements dans les quartiers les plus louches, si bien que la capitale est un site de choix pour la capture d’esclaves. Les clans skavens de Sub-Altdorf, notamment le clan Skaul, agrémentent leur situation financière en vendant des drogues aux marchands et contrebandiers humains. La corruption et les excès politiques qui sévissent dans la capitale permettent aux skavens de faire chanter et de contrôler aisément les politiciens humains.
 
 # Sous Delbertz
 Proba 0.001
