@@ -15,7 +15,8 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Description : Le Gouffre Noir est un réseau d’à-pics et de grottes situé dans une faille qui longe l’extrémité septentrionale du Massif d’Orquemont en Bretonnie. Cette une zone de cnflits entre divers clans skavens.
 
 # Le Mont Bossu
-Proba 0.002
+* Proba 0.0002 + 0.4 sir Clan Rictus
+* Description : Le Mont Bossu est la plus grande des Forteresses Skavens situées dans les Terres Sombres et le seul carrefour du Cloaque permettant l’accès à cette région. La principale fonction de cette forteresse est de fournir au Cloaque des esclaves Gobelins et de rechercher des filons de fer et de cuivre pour les forges du Clan Rictus. 
 
 # Sous Mousillon
 Proba 0.002
