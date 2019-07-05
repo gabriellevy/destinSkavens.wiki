@@ -27,7 +27,7 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Description : la population humaine importante d'Altdorf permet aux skavens de pratiquer des enlèvements dans les quartiers les plus louches, si bien que la capitale est un site de choix pour la capture d’esclaves. Les clans skavens de Sub-Altdorf, notamment le clan Skaul, agrémentent leur situation financière en vendant des drogues aux marchands et contrebandiers humains. La corruption et les excès politiques qui sévissent dans la capitale permettent aux skavens de faire chanter et de contrôler aisément les politiciens humains.
 
 # Sous Delbertz
-* Proba 0.001
+* Proba 0.001 + 0.05 si Skyre + 0.05 si Mors + 0.05 si Moulder + 0.05 si Eshin + 0.02 Pestilens +0.05 si Skab +0.05 Sleekit +0.05 Skaar
 * Description : la récente affluence de réfugiés a fait de Delberz une importante source d’esclaves, de main-d’œuvre de prisonniers et de sujets vivants pour les expériences du Clan Moulder. Plus grosse communauté sur l’axe souterrain qui relie Middenheim à Altdorf, Sub-Delberz est également une étape où les Skavens de tous les clans peuvent se reposer et se sustenter.
 * Proba de guerre de clan +0.1
 
