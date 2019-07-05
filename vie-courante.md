@@ -145,3 +145,6 @@ Au hasard parmi : Peste Noire, la Variole Rouge et les Yeux Purulents
 Si statut social > 350 && pas déjà d'amulette
 Proba 0.01
 _"Ces amulettes sont des morceaux de Malepierre bénis par le Rat Cornu qui ne sont décernés qu’aux plus puissants Skavens. Ces blocs grossièrement travaillés sont littéralement incrustés dans la chair du Skaven, en émergeant telle une excroissance osseuse. Si un Skaven vient à perdre un œil, il le remplacera souvent par une Amulette de Malepierre qui fera office d’organe de remplacement. Certaines amulettes sont ensorcelées afin de contenir un sort ou autre principe nuisible pour l’ennemi. "_
+
+## Bonnes sources pour ajouter des événements de vie quotidienne : 
+https://bibliotheque-imperiale.com/index.php/Sub-Delberz
