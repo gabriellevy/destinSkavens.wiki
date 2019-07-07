@@ -6,7 +6,7 @@ Si esclave probabilité de lui être sacrifié : encore 0.05
 Si guerrier ou vermine de choc
 Proba 0.005
 
-##Droit à la reproduction
+## Droit à la reproduction
 Si Statut >=250
 Proba 0.4
 Une seule fois
