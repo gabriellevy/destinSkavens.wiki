@@ -1,5 +1,5 @@
 * ajouter des événements de [vie courante](vie-courante)
-* boucle de génération d'événement (retour au même événement, maj de [statut social](Statut-social) temporaire etc...)
+* comptabilisation de la durée de vie
 
 ---------------------
 quand le wiki sera complété : 
