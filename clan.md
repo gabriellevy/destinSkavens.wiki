@@ -139,4 +139,7 @@ Fourrure teinte
 * Decsription : Les Skavens du Clan Treecherik sont des vassaux du Clan Eshin. Ce sont des meurtriers perfides, indignes de confiance - même en comparaison des standards douteux des Skavens. 
 ![](https://bibliotheque-imperiale.com/images/thumb/6/6d/BanniereClanTreecherik.jpg/150px-BanniereClanTreecherik.jpg)
 
+## Skaar
+* Description : Le Clan Skaar est renommé pour ses opérations d’extraction minière extensives. Doués pour dénicher les filons de Malepierre, ses membres travaillent souvent en étroite collaboration avec les Clans Skryre et Moulder,
+
 ?? Clan Liskit
