@@ -32,10 +32,13 @@ https://bibliotheque-imperiale.com/images/thumb/0/0d/Skarogne.jpg/400px-Skarogne
 * Proba de guerre de clan +0.1
 
 # Sous Middenheim
-Proba 0.001
+* Proba 0.001
+* Description : Le repaire sous Middenheim a toujours été source de problèmes pour les Skavens. Tous les minerais ont été exploités il y a longtemps par les Nains, et il y est difficile de capturer des esclaves car la communauté est petite et bien protégée. Malgré tous ces inconvénients, le Conseil des Treize a insisté pour que les Skavens maintiennent une présence à Middenheim.
 
 # Fosse putride
-Proba 0.001
+* Proba 0.01
+* Proba guerre de clan, révolte d'esclave, assassinat + 0.05
+* Description : Situé dans les Voûtes, la tanière Skaven appelé Fosse Putride est un passage important dans l’Empire Souterrain. Comme beaucoup d’autres repaires, il repose sur l’exploitation minière et l’esclavage. Cette route est également secondée par de nombreuses rivières souterraines. Le principal problème de ce repaire est la lutte qui s’est déclarée pour son contrôle.
 
 # Mont Purulent
 Proba 0.001
