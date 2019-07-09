@@ -142,4 +142,8 @@ Fourrure teinte
 ## Skaar
 * Description : Le Clan Skaar est renommé pour ses opérations d’extraction minière extensives. Doués pour dénicher les filons de Malepierre, ses membres travaillent souvent en étroite collaboration avec les Clans Skryre et Moulder,
 
+## Scruten
+* Description : Le Clan Scruten (ou Skruten) est particulièrement paranoïaque et dévot. Bien que les Skavens soient tous d’une nature suspicieuse, le Clan Scruten semble particulièrement touché par ce trait de caractère. Il a tendance à vivre en autarcie, c’est pourquoi il ne fait qu’un usage très limité des inventions du Clan Skryre, n’engage que rarement des agents du Clan Eshin (ils s’en méﬁent beaucoup trop) et ne prête aucun crédit aux décoctions empoisonnées du Clan Pestilens.
+https://bibliotheque-imperiale.com/images/2/24/BanniereScuten.jpg
+
 ?? Clan Liskit
