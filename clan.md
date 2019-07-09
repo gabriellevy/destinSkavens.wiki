@@ -22,6 +22,7 @@ Plus de loyauté
 Seigneur : Griznekt Fourrage-les-hommes
 Puissance : 450
 * Double la proba d'avoir une fourrure noire puis d' être une vermine de choc
+* Description : Considérés comme certains des meilleurs guerriers de la société Skaven, les hommes-rats du Clan Skab louent souvent leurs services aux autres Clans. Plus important encore, le Clan Skab a tendance à produire plus de Skavens noirs que les autres maisons et ses rangs comptent un nombre incroyable de Vermines de Choc. Ces guerriers expérimentés sont souvent vendus aux autres Clans pour faire office de gardes du corps des Chefs.
 
 ![](https://vignette.wikia.nocookie.net/warhammerfb/images/6/64/Warhammer_Skaven_Banner.png/revision/latest?cb=20161118023346)
 
@@ -145,5 +146,14 @@ Fourrure teinte
 ## Scruten
 * Description : Le Clan Scruten (ou Skruten) est particulièrement paranoïaque et dévot. Bien que les Skavens soient tous d’une nature suspicieuse, le Clan Scruten semble particulièrement touché par ce trait de caractère. Il a tendance à vivre en autarcie, c’est pourquoi il ne fait qu’un usage très limité des inventions du Clan Skryre, n’engage que rarement des agents du Clan Eshin (ils s’en méﬁent beaucoup trop) et ne prête aucun crédit aux décoctions empoisonnées du Clan Pestilens.
 https://bibliotheque-imperiale.com/images/2/24/BanniereScuten.jpg
+
+## Skaul
+* Description : Personne ne sait exactement comment le Clan Skaul a pu garder une place au Conseil des Treize aussi longtemps. Sa population est presque entièrement composée d’hédonistes et de toxicomanes qui persistent à user des narcotiques fabriqués à partir de Malepierre plus que de raison. Leur succès tient peut-être au fait que plusieurs Prophètes Gris sont nés de géniteurs du Clan Skaul lors des cinq dernières décennies. Certains pensent qu’il existe un lien entre l’utilisation de drogue et le nombre croissant de Prophètes Gris qui naissent dans le Clan. 
+
+## Flem
+* Description : Souvent confondus avec ceux du Clan Pestilens, les Skavens du Clan Flem se sont profondément investis dans les arts de la peste. Ils différent de leurs rivaux supérieurs dans la mesure où ils ne font pas preuve du même fanatisme religieux que les Moines de la Peste, mais rares sont les autres Skavens qui prennent la peine de le remarquer ou même de différencier les deux Clans.
+
+## Sleekit
+* Description : Bien des passages de l’Empire Souterrain sont reliés par des rivières ou des mers plongées dans l’obscurité. Si la plupart des Skavens évitent ces régions à cause des sinistres créatures qu’elles sont censées abriter, le Clan Sleekit les recherche comme s’il s’agissait de denrées rares. On dit que les rats-mariniers du Clan Sleekit, marins et navigateurs expérimentés, ont exploré le monde d’en dessous jusqu’à ses limites et connaissent de terribles secrets concernant les autres choses qui rôdent dans ce monde privé de soleil.
 
 ?? Clan Liskit
