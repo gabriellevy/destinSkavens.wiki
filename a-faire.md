@@ -5,5 +5,4 @@
 ---------------------
 quand le wiki sera complété : 
 * Compléter le lieu de naissance (description + conditions spéciales)
-* ajouter descriptions au clan
-* ajouter les conditions spéciales aux professions
+* ajouter les conditions spéciales aux professions et des clans
