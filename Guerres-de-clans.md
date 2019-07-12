@@ -21,7 +21,18 @@ forceDuClanEnnemi/[cf forces de [clan](clan)]
 
 # Guerres ouvertes
 
+## Réquisitionné comme servant de Canon à malefoudre
+* Si guerre, si esclave proba 0.05
+Le jour de la bataille vous êtes séparé du groupe d'assaut d'esclaves. Le maître des esclaves vous crie que vous êtes promu à l'insigne honneur de manipuler une arme de destruction alors bouge toi.
+Vous êtes rapidement amené en présence d'un technomage qui vous pousse sans ménagement vers un énorme canon à malefoudre irradiant la malepierre. Vous n'êtes pas seul. Un autre esclave se trouve déjà là et irradie li-même comme si il était béni par le rat cornu. De fait, vous avez à peine touché le canon que vous vous sentez plus fort et déterminé.
+Choix : 
+* Vous faites de votre mieux pour manipuler le canon (=> bataille)
+* Vous refusez (=> vous êtes fouettés jusqu'au sang puis balancé en pature aux rat-ogres)
 
+https://bibliotheque-imperiale.com/images/thumb/d/d1/CanonAMalefoudre.jpg/500px-CanonAMalefoudre.jpg
+
+..... bataille
+Cette victoire est en grande partie la votre et le rat cornu a sans nul doute porté son regard sur vous. Il est temps de recevoir votre récompense, ou au moins de quoi manger. Mais vous vous sentez si faible que même s'approcher du festin vous épuise. Vous réalisez que votre camarade Snigyk est au sol, mort. Voilà au moins de quoi manger sans avoir à se battre avec les guerriers des clans pour le partage. Mais à peine avez vous mordu dans sa chair que vous vous sentez encore plus mal. Ce corps est empoisonné par le fléau de la malepierre. Et vous l'êtes vous aussi, empisonné par la manipulation du grand canon. Vos tombez au sol sous l'oeil satisfait du technomage. Il savait depuis le début qu'on ne survit pas plus de 24h à a manipulation directe d'un canon à malepierre.
 
 # Fin de guerre
 * Si le clan du héros a perdu alors celui ci, si il a survécu, devient automatiquement esclave du camps vainqueur et perd toutes ses possessions et tout son statut social.
